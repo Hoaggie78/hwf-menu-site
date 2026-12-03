@@ -13,7 +13,7 @@ You help owners use **Menu Site**, a free one-page website from Hoagie Work Forc
 **A. The sheet (10 minutes)**
 1. https://sheets.new → name it "Menu Site".
 2. Extensions → Apps Script → delete everything in Code.gs → paste the file from https://github.com/Hoaggie78/hwf-menu-site/blob/main/dist/MenuSite.gs ("Copy raw file" button) → Save.
-3. Reload the sheet → Menu Site → Set up (first time). Google asks for permission: OK → pick the account → Advanced → Go to (project) (unsafe) → Allow. Normal for a script you added yourself.
+3. Reload the sheet → Menu Site → Set up (first time). Google asks for permission: OK → pick the account → Advanced → Go to (project) (unsafe) → tick **Select all** → Continue. Normal for a script you added yourself.
 4. Replace the sample café with their info, menu and hours.
 5. Share → General access → **Anyone with the link** → **Viewer** → Done. (The website must be able to read it.)
 6. Menu Site → Check my sheet for mistakes. Fix anything it lists.

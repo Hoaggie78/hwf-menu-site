@@ -85,7 +85,7 @@ No coding. Every step says exactly what to click.
 5. Click **Menu Site → Set up (first time)**. Google asks for permission:
    1. **Authorisation required** → click **OK** and pick your Google account.
    2. **"Google hasn't verified this app"** → click **Advanced**, then **Go to … (unsafe)**. It's the script you just pasted; see [section 8](#8-safety-and-privacy).
-   3. Click **Allow**, then **Menu Site → Set up (first time)** again.
+   3. Tick **Select all**, click **Continue**, then **Menu Site → Set up (first time)** again.
 6. You now have four tabs filled with a made-up café. Replace it with yours:
 
    | Tab | What goes in it |
@@ -132,7 +132,7 @@ You never need to touch the website files again. The only exception is changing 
 | A price looks odd | Typed oddly. | Use a number (12.95) or words ("Market price"). |
 | Changes don't show | The browser cached the page. | Refresh. Wait a minute. |
 | No **Menu Site** menu in the sheet | The script isn't saved, or the sheet wasn't reloaded. | Reload; check Extensions → Apps Script shows the code. |
-| "Google hasn't verified this app" | Normal for your own script. | **Advanced → Go to … (unsafe) → Allow.** |
+| "Google hasn't verified this app" | Normal for your own script. | **Advanced → Go to … (unsafe)**, tick **Select all**, **Continue**. |
 
 Still stuck? Email **contact@hoagieworkforce.com** or call or text **(707) 502-2302**.
 
