@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node --test tests/",
     "bundle": "node tools/bundle.js",
-    "build-ai": "node tools/build_ai.js"
+    "build-ai": "node tools/build_ai.js",
+    "demo": "node tools/make_demo.js"
   },
   "hwf": {
     "title": "Menu Site",

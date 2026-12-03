@@ -104,3 +104,9 @@ test('the page has every element the script fills in, and the sheet script uses 
   assert.equal(fs.readFileSync(path.join(root, 'src', 'MenuCore.js'), 'utf8'), js, 'run: cp docs/menu.js src/MenuCore.js');
   assert.match(fs.readFileSync(path.join(root, 'docs', 'config.js'), 'utf8'), /sheetId: 'PASTE-YOUR-SHEET-ID-HERE'/);
 });
+
+test('the live demo page is up to date with the real page', () => {
+  const { demoHtml } = require('../tools/make_demo.js');
+  assert.equal(fs.readFileSync(path.join(root, 'docs', 'demo.html'), 'utf8'), demoHtml(), 'run npm run demo');
+  assert.match(demoHtml(), /made-up café/);
+});

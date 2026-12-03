@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu and hours</title>
+  <meta name="description" content="Menu, hours, phone and directions.">
+  <link rel="stylesheet" href="style.css">
+  <script>window.SITE = { sheetId: "demo", timeZone: "America/Los_Angeles", phone: "" };
+window.DEMO_TABS = {"Info":"\"Field\",\"Value\"\n\"Name\",\"Driftwood Café (sample)\"\n\"Tagline\",\"Coffee, chowder and pie by the bay\"\n\"Phone\",\"(707) 555-0142\"\n\"Address\",\"123 Example St, Arcata, CA 95521\"\n\"Map link\",\"\"\n\"Order link\",\"\"\n\"Instagram\",\"\"\n\"Facebook\",\"\"\n\"Type\",\"CafeOrCoffeeShop\"\n\"Cuisine\",\"American, coffee\"","Menu":"\"Section\",\"Item\",\"Description\",\"Price\",\"Tags\",\"Available\"\n\"Coffee\",\"Drip coffee\",\"Locally roasted, free refills\",\"3.25\",\"vegan\",\"yes\"\n\"Coffee\",\"Latte\",\"Double shot, any milk\",\"5.75\",\"\",\"yes\"\n\"Coffee\",\"Oat milk mocha\",\"House chocolate\",\"6.50\",\"vegan\",\"yes\"\n\"Breakfast\",\"Breakfast burrito\",\"Eggs, potatoes, cheddar, salsa verde\",\"11.50\",\"\",\"yes\"\n\"Breakfast\",\"Avocado toast\",\"Sourdough, chili flakes, lemon\",\"10.50\",\"vegetarian\",\"yes\"\n\"Lunch\",\"Clam chowder bowl\",\"With sourdough\",\"12.95\",\"\",\"yes\"\n\"Lunch\",\"Turkey pesto sandwich\",\"Provolone, greens, focaccia\",\"13.50\",\"\",\"yes\"\n\"Lunch\",\"Soup of the day\",\"Ask us\",\"Market price\",\"\",\"yes\"\n\"Sweets\",\"Blackberry pie\",\"By the slice, while it lasts\",\"5.95\",\"vegetarian\",\"no\"","Hours":"\"Day\",\"Opens\",\"Closes\"\n\"Monday\",\"Closed\",\"\"\n\"Tuesday\",\"7 am\",\"3 pm\"\n\"Wednesday\",\"7 am\",\"3 pm\"\n\"Thursday\",\"7 am\",\"3 pm\"\n\"Friday\",\"7 am\",\"3 pm\"\n\"Friday\",\"5 pm\",\"9 pm\"\n\"Saturday\",\"8 am\",\"9 pm\"\n\"Sunday\",\"8 am\",\"2 pm\"","Special hours":"\"Date\",\"Opens\",\"Closes\",\"Note\"\n\"2026-12-24\",\"7 am\",\"12 pm\",\"Christmas Eve: closing early\"\n\"2026-12-25\",\"Closed\",\"\",\"Merry Christmas!\"\n\"2027-01-01\",\"Closed\",\"\",\"Happy New Year\""};
+window.fetch = function (u) { var t = decodeURIComponent(String(u).split("sheet=")[1]); return Promise.resolve({ ok: true, text: function () { return Promise.resolve(window.DEMO_TABS[t]); } }); };</script>
+  <script src="menu.js"></script>
+  <script type="application/ld+json" id="ld">{}</script>
+</head>
+<body>
+  <p style="margin:0;padding:8px;text-align:center;background:#2f6f4e;color:#fff;font:14px system-ui">Demo with a made-up café. <a style="color:#fff" href="https://github.com/Hoaggie78/hwf-menu-site">Get this site free</a></p>
+  <header class="top">
+    <h1 id="name">Loading…</h1>
+    <p id="tagline" class="tagline"></p>
+    <p id="status" class="status">Checking today's hours…</p>
+    <p id="today" class="today-hours"></p>
+    <nav id="actions" class="actions" aria-label="Contact and directions"></nav>
+  </header>
+
+  <main>
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Menu</h2>
+      <div id="menu-list"></div>
+    </section>
+
+    <section id="hours" aria-labelledby="hours-title">
+      <h2 id="hours-title">Hours</h2>
+      <table><tbody id="hours-list"></tbody></table>
+      <p id="address" class="address"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="social" class="social"></p>
+    <p class="credit">Menu kept up to date in Google Sheets · free template by <a href="https://hoagieworkforce.com">Hoagie Work Force</a></p>
+  </footer>
+</body>
+</html>

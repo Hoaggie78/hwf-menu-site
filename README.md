@@ -6,6 +6,8 @@ Change a price or your holiday hours in the sheet, and the website shows it righ
 
 *Made by [Hoagie Work Force](https://hoagieworkforce.com), hands-on AI and automation help for small businesses in Humboldt County, California. The café in the pictures is made up.*
 
+**[See the live demo →](https://hoaggie78.github.io/hwf-menu-site/demo.html)** (a made-up café)
+
 | On a computer | On a phone |
 |---|---|
 | ![The sample café's site on a computer](images/desktop.jpg) | ![The sample café's hours on a phone](images/phone.jpg) |
