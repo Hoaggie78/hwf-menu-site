@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu and hours</title>
+  <meta name="description" content="Menu, hours, phone and directions.">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="menu.js"></script>
+  <script type="application/ld+json" id="ld">{}</script>
+</head>
+<body>
+  <header class="top">
+    <h1 id="name">Loading…</h1>
+    <p id="tagline" class="tagline"></p>
+    <p id="status" class="status">Checking today's hours…</p>
+    <p id="today" class="today-hours"></p>
+    <nav id="actions" class="actions" aria-label="Contact and directions"></nav>
+  </header>
+
+  <main>
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Menu</h2>
+      <div id="menu-list"></div>
+    </section>
+
+    <section id="hours" aria-labelledby="hours-title">
+      <h2 id="hours-title">Hours</h2>
+      <table><tbody id="hours-list"></tbody></table>
+      <p id="address" class="address"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="social" class="social"></p>
+    <p class="credit">Menu kept up to date in Google Sheets · free template by <a href="https://hoagieworkforce.com">Hoagie Work Force</a></p>
+  </footer>
+</body>
+</html>

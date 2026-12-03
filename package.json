@@ -1,0 +1,27 @@
+{
+  "name": "hwf-menu-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Menu Site: a free Hoagie Work Force tool.",
+  "scripts": {
+    "test": "node --test tests/",
+    "bundle": "node tools/bundle.js",
+    "build-ai": "node tools/build_ai.js"
+  },
+  "hwf": {
+    "title": "Menu Site",
+    "gsName": "MenuSite.gs",
+    "bundle": [
+      "MenuCore.js",
+      "Sample.js",
+      "Sheet.js"
+    ],
+    "menu": [
+      "setUp",
+      "showSiteCode",
+      "checkSheet",
+      "loadSampleData"
+    ]
+  },
+  "license": "MIT"
+}
